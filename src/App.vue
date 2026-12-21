@@ -1,7 +1,6 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
-</script>
+<script setup></script>
 
-<template>
-  <HelloWorld />
-</template>
+<template>App组件</template>
+
+<style scoped>
+</style>
